@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+    .accordion > button {
+        @apply bg-cyan-50 text-gray-800 cursor-pointer p-[18px] w-full border-none transition-colors duration-300
+         ease-in-out rounded-4xl mt-2;
+    }
+    .accordion > button:not(.active):hover {
+        @apply hover:bg-cyan-100;
+    }
+    .accordion > button.active {
+        @apply bg-cyan-200 font-bold;
+    }
+
+    .panel {
+       @apply bg-emerald-50 text-gray-800 overflow-hidden max-h-0 py-0 px-5 transition-colors duration-300 ease-in mt-2 rounded-4xl;
+       transition-property: max-height, padding;
+        @apply duration-300 ease-in-out;
+    }
+    .panel.active {
+        @apply bg-emerald-50 max-h-[500px] p-5;
+    }
+    .panel > p {
+        @apply bg-emerald-50 overflow-hidden text-xl;
+    }
